@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>DUMBWEBSITE2</title>
+</head>
+<body>
+    <div id="list">
+        <table>
+            <tr>
+                <th>clicks = 1cps</th>
+                <th>cost = 50</th>               
+            </tr>
+            <tr>
+                <th>moms = 25cps</th>
+                <th>cost = 150</th>
+            </tr>
+            <tr>
+                <th>dads = 50cps</th>
+                <th>cost = 300</th>
+            </tr>
+            <tr>
+                <th>sises = 150cps</th>
+                <th>cost = 500</th>
+            </tr>
+            <tr>
+                <th>bros = 300cps</th>
+                <th>cost = 1000</th>
+            </tr>
+        </table>
+    </div>
+    <div id="main">
+        <h1>clicker</h1>
+        <div>
+            <button id="button" onclick="increment()">click</button>
+            <button id="Boost" onclick="buyBoost()">Boost</button>
+        </div>
+        <div>
+            <h2 id="requirement" ></h2>
+            <h2>points</h2>
+            <h2 id = "point" ></h2>
+            
+        </div>
+        <section>
+            <div>
+                <button onclick="clicks()" class="upgrades" id="cklicks"  >cklicks</button>
+                <button onclick="moms()" class="upgrades" id="moms">moms</button>
+                <button onclick="dads()" class="upgrades" id="dads">dads</button>
+                <button onclick="sises()" class="upgrades" id="sises">sises</button>
+                <button onclick="bro()" class="upgrades" id="bros">bros</button>
+            </div>
+        </section>        
+    </div>
+<script src="script.js"></script>    
+</body>
+</html>
